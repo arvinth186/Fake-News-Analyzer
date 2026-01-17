@@ -82,6 +82,66 @@ Fake-News-Analyzer/
 
 <h2>🚀 How to Run the Project</h2>
 
+<hr/>
+
+<h2>⚠️ Model Files Setup</h2>
+
+<p>
+This project uses a <b>pre-trained and fine-tuned DistilBERT model</b>.  
+If you are cloning this repository for the first time, please follow the steps below to set up the model files correctly.
+</p>
+
+<h3>🔁 Step 1: Re-run Training Notebook in Google Colab</h3>
+
+<ul>
+  <li>Open <code>train_news.ipynb</code> in <b>Google Colab</b></li>
+  <li>Run all cells to train and evaluate the model</li>
+  <li>At the end of training, the model and tokenizer will be saved</li>
+</ul>
+
+<h3>⬇️ Step 2: Download Saved Model Files</h3>
+
+<p>
+After training completes in Colab, download the saved model folder containing files such as:
+</p>
+
+<ul>
+  <li><code>model.safetensors</code></li>
+  <li><code>config.json</code></li>
+  <li><code>tokenizer.json</code></li>
+  <li><code>tokenizer_config.json</code></li>
+  <li><code>special_tokens_map.json</code></li>
+  <li><code>vocab.txt</code></li>
+</ul>
+
+<h3>📂 Step 3: Place Files into <code>model/</code> Directory</h3>
+
+<p>
+Copy the downloaded files and place them inside the <code>model/</code> folder of this project so that the structure looks like:
+</p>
+
+<pre>
+model/
+├── config.json
+├── model.safetensors
+├── tokenizer.json
+├── tokenizer_config.json
+├── special_tokens_map.json
+└── vocab.txt
+</pre>
+
+<h3>▶️ Step 4: Run the Application</h3>
+
+<ul>
+  <li>Start the FastAPI backend using <code>main.py</code></li>
+  <li>Run the Streamlit frontend using <code>app.py</code></li>
+</ul>
+
+<p>
+⚠️ <b>Note:</b> The application will not work unless the required model files are present inside the <code>model/</code> directory.
+</p>
+
+
 <h3>1️⃣ Run FastAPI Backend</h3>
 
 <pre>
